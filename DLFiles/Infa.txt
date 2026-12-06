@@ -1,0 +1,4743 @@
+{{monument-title|region=ru-mos|lat=55.427|long=37.549|zoom=12|districtid=Q19520|banner=Панорама Подольские Курсанты 2020.jpg
+|wikivoyage= [[Подольск]]
+|otherlists= [[Культурное наследие России/Московская область/Подольский район|Подольский район]]
+}}
+==Банная ул.==
+{{monument |type= architecture |status= destroyed
+|lat= 55.455780 |long= 37.581119 |precise= yes
+|name= Жилой дом
+|knid= 5040268000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Банная улица, 2
+|year= 1928 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Банная, 2 2020 01.jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.456367 |long= 37.580903 |precise= yes
+|name= Жилой дом
+|knid= 5040269000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Банная улица, 4
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Банная, 4 2020 02.jpg
+|wdid= Q128645703
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457755 |long= 37.581559 |precise= yes
+|name= Жилой дом
+|knid= 5040270000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Банная улица, 10
+|year= 1933 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Podolsk, Moscow Oblast, Russia - panoramio (15).jpg
+|wdid= Q128645708
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457322 |long= 37.582251 |precise= yes
+|name= Жилой дом
+|knid= 5040271000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Банная улица, 10А
+|year= 1928 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Банная, 12А 2020.jpg
+|wdid= Q128645712
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.458113 |long= 37.582197 |precise= yes
+|name= Жилой дом
+|knid= 5040272000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Банная улица, 12
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Банная, 12 2020.jpg
+|wdid= Q128645717
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Барамзиной==
+{{monument |type=architecture
+|lat=55.434370 |long=37.563314 |precise=yes
+|name= Жилой дом |knid=5040206000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=улица Барамзиной, 14/4
+|year=1954 г.
+|description=Поздняя сталинская архитектура.
+|image=Сталинское здание (Подольск).jpg
+|wdid= Q128645458
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style=
+}}
+
+==Беляевская ул.==
+{{monument |type= architecture |status= 
+|lat= |long= |precise= yes
+|name= Комплекс писчебумажной фабрики Е.Е. Пельтцера
+|knid= 5040151000 |complex= 5040151000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Беляевская улица
+|year= кон. XIX в. |author= 
+|description= 
+|image= Писчебумажная_фабрика Пельтцера Дубровицы.jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.438030 |long= 37.499595 |precise= yes
+|name= Квартира управляющего и казарма рабочих
+|knid= 5040151001 |complex= 5040151000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Беляевская улица, 19
+|year= кон. XIX в. |author= 
+|description= 
+|image= Жилой дом для рабочих фабрики Пельтцера.jpg
+|wdid= Q128645239
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437904 |long= 37.500404 |precise= yes
+|name= Казарма рабочих
+|knid= 5040151002 |complex= 5040151000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Беляевская улица, 21
+|year= кон. XIX в. |author= 
+|description= 
+|image= Жилой дом, Беляевская улица.jpg
+|wdid= Q128645245
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437446 |long= 37.499799 |precise= yes
+|name= Казарма рабочих
+|knid= 5040151003 |complex= 5040151000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Беляевская улица, 23
+|year= кон. XIX в. |author= 
+|description= 
+|image= Корпус писчебумажной фабрики Пельтцера.jpg
+|wdid= Q128645250
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Большая Зелёновская ул.==
+{{monument |type= monument |status= 
+|lat= 55.434180 |long= 37.544176 |precise= yes
+|name= Памятник Карлу Марксу
+|knid= 5040346000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Зелёновская улица
+|year= 1930-е гг., 1995 г. |author= 
+|description= Был установлен на постаменте памятнику гренадерам Милорадовича, в 1995 году перенесён.
+|image= Подольск._Памятник Карлу Марксу у ДК Карла Маркса.jpg
+|wdid= Q128645816
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.436293 |long= 37.548557 |precise= yes
+|name= Комплекс жилых домов Зелёновского района
+|knid= 5040384000 |complex= 5040384000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Зелёновская, Малая Зелёновская улица, улица Карла Маркса
+|year= 1880-1940 гг. |author= 
+|description= 
+|image= Жилая застройка по ул. Карла Маркса.jpg
+|wdid= Q128645857
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.436017 |long= 37.547876 |precise= yes
+|name= Жилой дом
+|knid= 5040384001 |complex= 5040384000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Карла Маркса, 36
+|year= нач. XX в. |author= 
+|description= Зингеровский дом.
+|image= Карла Маркса, 36 (Подольск).jpg
+|wdid= Q128645861
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435543 |long= 37.548231 |precise= yes
+|name= Жилой дом
+|knid= 5040384002 |complex= 5040384000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Карла Маркса, 37
+|year= 1909 г. |author= 
+|description= 
+|image= Карла Маркса, 37 (Подольск).jpg
+|wdid= Q128645866
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.434962 |long= 37.542689 |precise= yes
+|name= Жилой дом
+|knid= 5040384003 |complex= 5040384000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Малая Зелёновская улица, 26
+|year= 1897 г. |author= 
+|description= На здании были те же наличники, что и на снесённом историческом доме поэтессы [https://sun9-24.userapi.com/impf/c626525/v626525691/1113e/QnZZ-5APYUc.jpg?size=821x537&quality=96&sign=9fe615743ac138e6db74750aca63d9c5&type=album Н. Львовой]. На 2021 год дом обшит сайдингом и вставлены пластиковые стеклопакеты.
+|image= Малая Зелёновская, 26 (Подольск).jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435115 |long= 37.542374 |precise= yes
+|name= Жилой дом
+|knid= 5040384004 |complex= 5040384000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Малая Зелёновская улица, 26А
+|year= 1897 г. |author= 
+|description= Предположительно, флигель дома и обладает такими же наличниками. Необходимо проверить.
+|image= 
+|wdid= Q128645870
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.436602 |long= 37.547854 |precise= yes
+|name= Жилой дом извозчика Алымова
+|knid= 5031108000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Зелёновская улица, 7
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= (2) Подольск, улица Большая Зелёновская, 7.jpg
+|wdid= Q123957321
+|wiki= 
+|commonscat= Bolshaya Zelyonovskaya Street 7, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type=architecture
+|lat=55.434567 |long=37.543936 |precise=yes
+|name=Дом культуры имени Карла Маркса |knid=5040322000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=Большая Зелёновская улица, 50
+|year=1930-е гг.
+|description=
+|image=ДК им. Карла Маркса (Подольск).jpg
+|wdid= Q128645758
+|wiki=
+|commonscat=House of culture Karla Marksa (Podolsk)
+|link= |protection= |document=
+}}
+
+==Большая Ивановская ул.==
+{{monument |type= architecture |status= 
+|lat= 55.435854 |long= 37.541653 |precise= yes
+|name= Жилой дом
+|knid= 5040365000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Ивановская улица, 32
+|year= 1929 г. |author= 
+|description= 
+|image= Жилой дом (Малая Ивановская, 32, Подольск).jpg
+|wdid= Q128645844
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Большая Серпуховская ул.==
+{{monument |type= architecture |status= 
+|lat= 55.430795 |long= 37.546459 |precise= yes
+|name= Касса взаимопомощи купца Егорова
+|knid= 5040143000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 1/41
+|year= ок. 1900 г. |author= 
+|description= В 1932 г. надстроен 3-й этаж.
+|image= Касса_взаимопомощи купца Егорова Подольск 2020.jpg
+|wdid= Q128645212
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.42470 |long= 37.54666 |precise= yes
+|name= Комплекс зданий Завода «Ко Зингер»
+|knid= 5031103000 |complex= 5031103000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 2/30, 29, 31, 33, 35
+|year= 1912 г., 1914-1916 гг. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Podolsk Ko Zinger building complex.jpg
+|wdid= Q128644697
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.428981 |long= 37.545168 |precise= yes
+|name= Здание реального училища
+|knid= 5031103001 |complex= 5031103000
+|knid-new= 501811316020004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 2/24
+|year= 1912 г. |author= арх. В.А. Степанов
+|style= модерн
+|description= 
+|image= Здание_Реального училища Зингер 2020.jpg
+|wdid= Q128644702
+|wiki= 
+|commonscat= Bolshaya Serpukhovskaya Street 2/24, Podolsk |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.425302 |long= 37.54727 |precise= yes
+|name= Жилой дом ИТР завода
+|knid= 5031103002 |complex= 5031103000
+|knid-new= 501610644570004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 29
+|year= 1914-1916 гг. |author= 
+|style= модерн
+|description= 
+|image= Дом_ИТР завода Зингер 29 2020.jpg
+|wdid= Q128644711
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.424883 |long= 37.54736 |precise= yes
+|name= Жилой дом ИТР завода
+|knid= 5031103003 |complex= 5031103000
+|knid-new= 501610644500004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 31
+|year= 1914-1916 гг. |author= 
+|style= модерн
+|description= 
+|image= Дом_ИТР завода Зингер 31 2020.jpg
+|wdid= Q128644720
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.424495 |long= 37.547315 |precise= yes
+|name= Жилой дом ИТР завода
+|knid= 5031103004 |complex= 5031103000
+|knid-new= 501811316040004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 33
+|year= 1914-1916 гг. |author= 
+|style= модерн
+|description= 
+|image= Дом_ИТР завода Зингер 33 2020 01.jpg
+|wdid= Q128644723
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.42384 |long= 37.54742 |precise= yes
+|name= Жилой дом ИТР завода
+|knid= 5031103005 |complex= 5031103000
+|knid-new= 501811316030004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 35
+|year= 1914-1916 гг. |author= 
+|style= модерн
+|description= 
+|image= Дом_ИТР завода Зингер 35 2020.jpg
+|wdid= Q128644727
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.42826 |long= 37.55115 |precise= yes
+|name= Амбулатория завода «Ко Зингер»
+|knid= 5031103006 |complex= 5031103000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Матросская улица, 5
+|year= 1909 г. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Амбулатория_завода «Ко Зингер» 2021.jpg
+|wdid= Q128644731
+|wiki= 
+|commonscat= Matrosskaya 5, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.424603 |long= 37.545878 |precise= yes
+|name= Жилой дом офицеров пехотного и артиллерийского училищ
+|knid= 5040228000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 18/1
+|year= 1938 г. |author= 
+|description= Сталинская архитектура
+|image= Жилой дом офицеров пехотного и артиллерийского училищ (Подольск).jpg
+|wdid= Q128645559
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422721 |long= 37.545334 |precise= yes
+|name= Жилой дом
+|knid= 5040211000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 22
+|year= 1926 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой_дом Механического завода 22 Подольск лето 2020.jpg
+|wdid= Q128645481
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422747 |long= 37.544123 |precise= yes
+|name= Жилой дом
+|knid= 5040219000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 22А
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой_дом по ул. Б. Серпуховская, 22А Подольск лето 2020.jpg
+|wdid= Q128645517
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422181 |long= 37.545456 |precise= yes
+|name= Жилой дом
+|knid= 5040212000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 24
+|year= 1930 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой_дом Механического завода 24 Подольск 2020 01.jpg
+|wdid= Q128645487
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.425829 |long= 37.547378 |precise= yes
+|name= Здание ПЭМЗ
+|knid= 5040276000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 25
+|year= 1931 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Здание_ПЭМЗ по ул. Б. Серпуховская, 25 2020.jpg
+|wdid= Q128645725
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421660 |long= 37.545411 |precise= yes
+|name= Жилой дом
+|knid= 5040213000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 26/2
+|year= 1926 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Большая Серпуховская, 26-2 (Подольск).jpg
+|wdid= Q128645491
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420983 |long= 37.546161 |precise= yes
+|name= Жилой дом
+|knid= 5040230000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 28/1
+|year= 1942 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой дом Большая Серпуховская улица 28-1 Подольск 2026 01.jpg
+|wdid= Q128645566
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420306 |long= 37.546300 |precise= yes
+|name= Жилой дом
+|knid= 5040229000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 30
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Большая Серпуховская, 30 (Подольск).jpg
+|wdid= Q128645563
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420385 |long= 37.544799 |precise= yes
+|name= Жилой дом
+|knid= 5040217000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 30А
+|year= 1930 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Большая Серпуховская, 30А (Подольск) 01.jpg
+|wdid= Q128645509
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.419192 |long= 37.546372 |precise= yes
+|name= Жилой дом
+|knid= 5040232000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 34/2
+|year= 1952 г. |author= 
+|description= Сталинская архитектура.
+|image= Большая Серпуховская, 34-2 (Подольск).jpg
+|wdid= Q128645572
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.418006 |long= 37.546345 |precise= yes
+|name= Жилой дом Электромеханического завода
+|knid= 5040227000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 36/1
+|year= 1935 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой дом Электромеханического завода 04.jpg
+|wdid= Q128645553
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.418103 |long= 37.545734 |precise= yes
+|name= Прачечная с трубой
+|knid= 5040368000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 36А
+|year= 1934-36 гг. |author= 
+|style= конструктивизм
+|description= [[Обсуждение:Культурное_наследие_России/Московская_область/Подольск#5040368000|Довоенная советская архитектура с элементами конструктивизма]]
+|image= Большая Серпуховская, 36А 01.jpg
+|wdid= Q128645852
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.416146 |long= 37.546961 |precise= yes
+|name= Водонапорная башня
+|knid= 5040224000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 40А
+|year= 1928 г. |author= инж. В. Якоби
+|description= 
+|image= Водонапорная башня (Большая Серпуховская улица).jpg
+|wdid= Q128645541
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.416770 |long= 37.546740 |precise= yes
+|name= Жилой дом
+|knid= 5040237000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 40/1
+|year= 1950 г. |author= 
+|description= Сталинская архитектура.
+|image= Большая Серпуховская, 40-1 (Подольск).jpg
+|wdid= Q128645580
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.415978 |long= 37.546525 |precise= yes
+|name= Жилой дом
+|knid= 5040238000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 42
+|year= 1956 г. |author= 
+|description= Сталинская архитектура.
+|image= Большая Серпуховская, 42 (Подольск).jpg
+|wdid= Q128645584
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421159 |long= 37.547639 |precise= yes
+|name= Проходные ПЭМЗ
+|knid= 5040277000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 43
+|year= 1930-е гг. |author= 
+|style= конструктивизм
+|description= Обито современными материалами.
+|image= Проходные завода ПЭМЗ.jpg
+|wdid= Q128645731
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422066 |long= 37.547551 |precise= yes
+|name= Конструкторское бюро
+|knid= 5040278000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 43
+|year= 1950-е гг. |author= 
+|description= Сталинская архитектура.
+|image= Конструкторское бюро ПЭМЗ 01.jpg
+|wdid= Q128645736
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.417925 |long= 37.547944 |precise= yes
+|name= Пожарное депо
+|knid= 5040279000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 49
+|year= 1930-е гг. |author= 
+|style= конструктивизм
+|description= 
+|image= Пожарное депо (Большая Серпуховская) 01.jpg
+|wdid= Q128645740
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.415456 |long= 37.547531 |precise= yes
+|name= Жилой дом
+|knid= 5040239000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 44
+|year= 1940 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645590
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.414756 |long= 37.547863 |precise= yes
+|name= Жилой дом
+|knid= 5040240000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Большая Серпуховская улица, 46/2
+|year= 1954 г. |author= 
+|description= Сталинская архитектура.
+|image= Улица Большая Серпуховская, 46-2 (Сталинка).jpg
+|wdid= Q128645595
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Вокзальная пл.==
+{{monument |type= architecture |status= 
+|lat= 55.43229 |long= 37.56457 |precise= yes
+|name= Комплекс зданий железнодорожного вокзала
+|knid= 5031104000 |complex= 5031104000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Вокзальная площадь
+|year= кон. XIX в. – нач. XX в. |author= 
+|description= 
+|image= Podolsk Railway station square.jpg
+|wdid= Q4368039
+|wiki= Подольск (станция, Московская железная дорога)
+|commonscat= Podolsk train station |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43224 |long= 37.56521 |precise= yes
+|name= Вокзал
+|knid= 5000002462 |complex= 5031104000
+|knid-new= 501410763820005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Вокзальная площадь
+|year= 1889 г. |author= арх. Е.Я. Скорняков
+|description= 
+|image= Podolsk Railway station.jpg
+|wdid= Q128644518
+|wiki= 
+|commonscat= Podolsk train station |protection= Р
+|link= 
+|document= d15032002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43086 |long= 37.56400 |precise= no
+|name= Паровозное депо
+|knid= 5031104001 |complex= 5031104000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Вокзальная площадь
+|year= кон. XIX в. |author= 
+|description= 
+|image= Паровозное_депо Подольск 2020.jpg
+|wdid= Q128644740
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432771 |long= 37.564626 |precise= yes
+|name= Жилой дом для служащих
+|knid= 5031104002 |complex= 5031104000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Вокзальная площадь, 10
+|year= 1910 г., 3-4 этажи надстроены в 1938 г. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой_дом для служащих подольского вокзала 2020 01.jpg
+|wdid= Q128644745
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.433396 |long= 37.565182 |precise= no
+|name= Служебная постройка (амбулатория)
+|knid= 5031104003 |complex= 5031104000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Курская улица, 8
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432316 |long= 37.566306 |precise= yes
+|name= Станционная постройка
+|knid= 5040336000 |complex= 5031104000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Железнодорожная улица
+|year= 1928 г. |author= 
+|style= конструктивизм
+|description= .
+|image= Станционная постройка с надписью 1928 Подольск.jpg
+|wdid= Q128645789
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Вокзальная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.431218 |long= 37.561203 |precise= yes
+|name= Жилой дом
+|knid= 5040200000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Вокзальная улица, 2
+|year= 1930 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Podolsk, Moscow Oblast, Russia - panoramio (132).jpg
+|wdid= Q128645431
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.430906 |long= 37.559254 |precise= yes
+|name= Жилой дом
+|knid= 5040209000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Вокзальная улица, 6
+|year= 1938 г. |author= 
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645474
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Володи Дубинина==
+{{monument |type= architecture |status= 
+|lat= 55.414394 |long= 37.544926 |precise= yes
+|name= Жилой дом
+|knid= 5040241000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Володи Дубинина, 6/29
+|year= 1956 г. |author= 
+|description= Сталинская архитектура.
+|image= Володи Дубинина, 6-29 (жилой дом, Подольск).jpg
+|wdid= Q128645599
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Генерала Смирнова==
+{{monument |type= monument |status= 
+|lat= 55.416609 |long= 37.492142 |precise= yes
+|name= Статуя «Дионис»
+|knid= 5040144000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Генерала Смирнова, 1, корпус 1
+|year= 1881 г. |author= скульп. И.Ф. Моро
+|description= Была установлена на даче Паутынского. Находилась внутри ДК Карла Маркса, с декабря 2023 года – в интерьерах комплекса «Бани Алексеева»
+|image= 
+|wdid= Q128645218
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Дзержинского==
+{{monument |type=architecture
+|lat=55.435348 |long=37.563915 |precise=yes
+|name= Жилой дом |knid=5040204000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=улица Дзержинского, 3
+|year=1941 г.
+|description=Сталинская архитектура.
+|image=
+|wdid= Q128645450
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style=
+}}
+{{monument |type=architecture
+|lat=55.436070 |long=37.564374 |precise=yes
+|name= Жилой дом |knid=5040205000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=улица Дзержинского, 4
+|year=1941 г.
+|description=Сталинская архитектура.
+|image=
+|wdid= Q128645455
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style=
+}}
+
+==Железнодорожная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.420976 |long= 37.561943 |precise= yes
+|name= Жилой дом
+|knid= 5040168000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Железнодорожная улица, 6
+|year= нач. 1930-х гг. |author= 
+|style= конструктивизм
+|description= 
+|image= Железнодорожная, 6 (Подольск) 02.jpg
+|wdid= Q128645358
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type=architecture
+|lat=55.421293 |long=37.562206 |precise=yes
+|name=Жилой дом |knid=5040169000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Железнодорожная улица, 8/2
+|year= нач. 1930-х гг.
+|description=
+|image=
+|wdid= Q128645363
+|wiki=
+|commonscat=
+|link= |protection= |document= |style=конструктивизм
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422178 |long= 37.562163 |precise= yes
+|name= Жилой дом
+|knid= 5040170000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Железнодорожная улица, 12
+|year= 1934 г. |author= 
+|style= конструктивизм
+|description= 
+|image= 
+|wdid= Q128645366
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422753 |long= 37.562332 |precise= yes
+|name= Жилой дом
+|knid= 5040160000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Железнодорожная улица, 14/1
+|year= 1934 г. |author= арх. Б.Н. Шатнев
+|style= конструктивизм
+|description= 
+|image= Железнодорожная, 14-1 (Подольск) 01.jpg
+|wdid= Q128645315
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Индустриальная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.418497 |long= 37.544243 |precise= yes
+|name= Жилой дом
+|knid= 5040235000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Индустриальная улица, 5
+|year= 1940 г. |author= 
+|description= Сталинская архитектура.
+|image= Индустриальная, 5 (Подольск) 01.jpg
+|wdid= Q128645575
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.419146 |long= 37.543758 |precise= yes
+|name= Детский сад № 5
+|knid= 5040225000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Индустриальная улица, 6/13
+|year= 1920-е – 30-е гг. |author= 
+|style= конструктивизм
+|description= 
+|image= Индустриальная, 6-13 (Подольск).jpg
+|wdid= Q128645544
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Карла Маркса==
+{{monument |type= architecture |status= destroyed
+|lat= 55.435266 |long= 37.548929 |precise= no
+|name= Жилой дом купца
+|knid= 5030109000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Карла Маркса, 29
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43592 |long= 37.54822 |precise= yes
+|name= Жилой дом
+|knid= 5031109000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Карла Маркса, 32
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Карла Маркса, 32 (Подольск).jpg
+|wdid= Q128644819
+|wiki= 
+|commonscat= Karl Marx 32, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435411 |long= 37.548546 |precise= yes
+|name= Жилой дом и почтово-телеграфная контора купца М.А. Солодкова
+|knid= 5031110000
+|knid-new= 501411230910004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Карла Маркса, 33
+|year= 1881 г. |author= 
+|description= 
+|image= Жилой_дом купца М. А. Солодкова Подольск 2021 01.jpg
+|wdid= Q128644828
+|wiki= 
+|commonscat= Karl Marx 33, Podolsk |protection= М
+|link= 
+|document= d14042017
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435081 |long= 37.548135 |precise= no
+|name= Хозяйственная постройка
+|knid= 5030108000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Карла Маркса, 33
+|year= 1882 г. |author= 
+|description= 
+|image= 
+|wdid= Q128644642
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+
+==ул. Кирова==
+{{monument |type= monument |status= 
+|lat= 55.424754 |long= 37.527789 |precise= yes
+|name= Панно «Родина»
+|knid= 5040323000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 31
+|year= 1965 г. |author= худ. З.С. Дарбинян, А.А. Шаничев, Р.Н. Тихонова
+|description= Выполнено по технологии сграффито. Отреставрировано в 2013 году
+|image= Панно_«Родина» на здании бывшего кинотеатра в Подольске 2020.jpg
+|wdid= Q128645766
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.42938 |long= 37.53496 |precise= yes
+|name= Комплекс зданий земской больницы
+|knid= 5031105000 |complex= 5031105000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38
+|year= 1880-1882 гг. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Podolsk Hospital housing 5.jpg
+|wdid= Q128644749
+|wiki= 
+|commonscat= Zemstvo hospital in Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.42900 |long= 37.53474 |precise= yes
+|name= Госпитальное и родильное отделения (административное отделение)
+|knid= 5031105001 |complex= 5031105000
+|knid-new= 501811316010004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38 корпус 5
+|year= 1880-1882 гг. |author= 
+|description= 
+|image= ПЦРБ. Административное отделение.jpg
+|wdid= Q128644754
+|wiki= 
+|commonscat= Kirov Street 38/5, Podolsk |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.42892 |long= 37.53570 |precise= yes
+|name= Приёмный покой (лаборатория)
+|knid= 5031105002 |complex= 5031105000
+|knid-new= 501811316060004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38 корпус 16
+|year= 1912-1914 гг. |author= 
+|description= 
+|image= Podolsk Hospital housing 16.jpg
+|wdid= Q128644764
+|wiki= 
+|commonscat= Kirov Street 38/16, Podolsk |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+| lat=55.42970 | long=37.53576 |precise= yes
+|name= Родильное отделение (кардиологический корпус)
+|knid= 5031105003 |complex= 5031105000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38 корпус 13
+|year= 1900, 1914, 1930-е гг. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Родильное отделение (кардиологический корпус).jpg
+|wdid= Q128644773
+|wiki= 
+|commonscat=
+|link= |protection=М |document=d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43001 |long= 37.53652 |precise= yes
+|name= Дом персонала (лаборатория)
+|knid= 5031105004 |complex= 5031105000
+|knid-new= 501811316260004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38 корпус 19
+|year= 1912-1914 гг. |author= 
+|style= модерн
+|description= 
+|image= Podolsk Hospital housing 19.jpg
+|wdid= Q128644777
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+| lat=55.43025 | long=37.53603 |precise= yes
+|name= Хирургический корпус (кожное отделение)
+|knid= 5031105005 |complex= 5031105000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38 корпус 15
+|year= 1912-1914 гг. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Podolsk Hospital housing 15.jpg
+|wdid= Q128644782
+|wiki= 
+|commonscat= 
+|link= |protection=М
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.430186 |long= 37.535062 |precise= yes
+|name= Гараж больницы (инфекционное отделение)
+|knid= 5040325000
+|knid-new= |complex= 5031105000
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38к14
+|year= 1914 г. |author= 
+|description= 
+|image= ПЦРБ Гараж 38к14.jpg
+|wdid= Q128645780
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.429415 |long= 37.536832 |precise= yes
+|name= Главное здание больницы
+|knid= 5040324000
+|knid-new= |complex= 5031105000
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 38к18
+|year= 1937 г. |author= 
+|description= Сталинская архитектура
+|image= ПЦРБ Главный корпус.jpg
+|wdid= Q128645775
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.427208 |long= 37.531136 |precise= yes
+|name= Жилой дом офицеров пехотного и артиллерийского училищ
+|knid= 5040350000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 42
+|year= 1938 г. |author= 
+|description= Сталинская архитектура.
+|image= Кирова, 42 (Подольск).jpg
+|wdid= Q128645827
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.426728 |long= 37.529663 |precise= yes
+|name= Жилой дом офицеров пехотного и артиллерийского училищ
+|knid= 5040351000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 42А
+|year= 1937 г. |author= 
+|description= Сталинская архитектура.
+|image= Кирова, 42А (Подольск) жилой дом.jpg
+|wdid= Q128645831
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= history |status= 
+|lat= 55.423597 |long= 37.511900 |precise= yes
+|name= Комплекс зданий Подольского артиллерийского училища
+|knid= 5040337000 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74
+|year= 1930-е гг. |author= 
+|description= Сталинская архитектура. Ныне территория Центрального архива Минобороны РФ. Возможно ограничение на фотосъёмку.
+|image= Табличка_на сносимых зданиях Подольского артиллерийского училища.jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status= destroyed
+|lat= 55.422374 |long= 37.515732 |precise= yes
+|name= Казарма
+|knid= 5040337001 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74с1
+|year= 1930-е гг. |author= 
+|description= Снесено в сентябре 2022 года.
+|image= Одна_из казарм подольского артиллерийского училища 2021.jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status= 
+|lat= 55.421210 |long= 37.511850 |precise= yes
+|name= Казарма
+|knid= 5040337002 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74с5
+|year= 1930-е гг. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status=destroyed 
+|lat= 55.422966 |long= 37.514959 |precise= yes
+|name= Казарма
+|knid= 5040337003 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74с26
+|year= 1930-е гг. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status= 
+|lat= 55.421894 |long= 37.511289 |precise= yes
+|name= Казарма
+|knid= 5040337004 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74с7
+|year= 1930-е гг. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status= 
+|lat= 55.422838 |long= 37.510855 |precise= yes
+|name= Служебное здание
+|knid= 5040337005 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74с37
+|year= 1930-е гг. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status= 
+|lat= |long= |precise= yes
+|name= Надпись неизвестного курсанта на стене училища
+|knid= 5040337006 |complex= 5040337000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова, 74
+|year= 12 июля 1941 г. |author= 
+|description= Дословный текст надписи: «Стояли мы а папы наши уже там. На фронт отсюда мы ушли. Странное чувство у нас. 12.VII.41 г.» Уточнить, на каком именно здании.
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+|dismissed= d11052022
+}}
+{{monument |type= history |status= 
+|lat= 55.42324 |long= 37.51832 |precise= yes
+|name= Памятник подольским курсантам
+|knid= 5000807000
+|knid-new= 501410763870005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Кирова / улица Парковая
+|year= 1975 г. |author= скульп. А.Н. Новиков, А.Г. Мямлин, арх. Л.П. Земсков, Л.А. Скроб, худ. Ю.Л. Рычков
+|description= 
+|image= Moniment in Podolsk.jpg
+|wdid= Q108124806
+|wiki= Памятник подольским курсантам (Подольск)
+|commonscat= Monument to Podolsk cadets in Podolsk |protection= Р
+|link= http://kultura-podolsk.ru/index.php?option=com_attraction&amp;Itemid=10§ion=items§ion=items&amp;task=one&amp;id=20
+|document= d25011990
+}}
+
+==Комсомольская ул.==
+{{monument |type= monument |status= 
+|lat= 55.427447 |long= 37.553115 |precise= yes
+|name= Памятник М.И. Калинину
+|knid= 5040344000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Комсомольская улица
+|year= 1948 г. |author= 
+|description= Закрытая территория завода ПЭМЗ. Установлен во вторую годовщину смерти всесоюзного старосты 4 июня 1948 года
+|image= 
+|wdid= Q128645811
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432817 |long= 37.5433 |precise= yes
+|name= Жилой дом
+|knid= 5031111000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Комсомольская улица, 78
+|year= кон. XIX в. - нач. XX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Комсомольская,_78 (Подольск) 02.jpg
+|wdid= Q128644837
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+
+==пл. Ленина==
+{{monument |type= monument |status= 
+|lat= 55.430650 |long= 37.545286 |precise= yes
+|name= Памятник В.И. Ленину
+|knid= 5031323000
+|knid-new= 502311398100005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= площадь Ленина
+|year= 1958 г. |author= скульп. З.И. Азгур, арх. Л.П. Земсков
+|description= 
+|image= Lenin Monument Podolsk.jpg
+|wdid= Q128645138
+|wiki= 
+|commonscat=  |protection= Р
+|link= 
+|document= d01112023
+}}
+
+==пр. Ленина==
+{{monument |type= architecture |status= 
+|lat= 55.439262 |long= 37.557206 |precise= yes
+|name= Жилой дом Н.И. Белоджаевой
+|knid= 5031112000
+|knid-new= 501610644460004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 41
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Подольск, проспект Ленина, 41.jpg
+|wdid= Q128644842
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.439119 |long= 37.55725 |precise= yes
+|name= Жилой дом К.Д. Артемьевой
+|knid= 5031113000
+|knid-new= 501811316050004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 43
+|year= кон. ХIX – нач. ХХ в. |author= 
+|description= 
+|image= Жилой_дом К.Д. Артемьевой 2020 02.jpg
+|wdid= Q128644846
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.438964 |long= 37.557790 |precise= yes
+|name= Музей-заповедник «Подолье»
+|knid= 5040077000 |complex= 5040077000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 45-53
+|year= |author= 
+|description= Действующий музей
+|image= Museum of Komsomol history in Podolsk.jpg
+|wdid= Q128645178
+|wiki= 
+|commonscat= Historical and Memorial Museum Reserve Podolye
+|link= http://www.museum.ru/M456
+}}
+{{monument |type= architecture |status= 
+|lat= 55.438900 |long= 37.557328 |precise= yes
+|name= Флигель усадьбы В.П. Кедровой
+|knid= 5031075000 |complex= 5040077000
+|knid-new= 501411230900004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 45
+|year= XIX в. |author= 
+|description= 
+|image= Флигель_усадьбы В.П. Кедровой 2020.jpg
+|wdid= Q128644650
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d14042017
+}}
+{{monument |type= monument |status= 
+|lat= 55.438580 |long= 37.557056 |precise= yes
+|name= Памятник В.И. Ленину
+|knid= 5000002888 |complex= 5040077000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 47
+|year= 1960 г. |author= скульп. С.Д. Меркуров, арх. Л.П. Земсков
+|description= 
+|image= Памятник В.И. Ленину в Подольске у дома-музея, 2020, 02.JPG
+|wdid= Q128644521
+|wiki= 
+|commonscat= |protection= Ф
+|link= 
+|document= d06092002
+}}
+{{monument |type= history |status= 
+|lat= 55.438707 |long= 37.557319 |precise= yes
+|name= Усадьба В.П. Кедровой, где в 1900 году жил В.И. Ленин
+|knid= 5010355000 |complex= 5040077000
+|knid-new= 501410763810006
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 47
+|year= XIX в. |author= 
+|description= Действующий дом-музей (Историко-культурный заповедник «Подолье»).
+|image= Lenin house in Podolsk.jpg
+|wdid= Q128644631
+|wiki= 
+|commonscat= |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437788 |long= 37.555815 |precise= yes
+|name= Дом Морозова
+|knid= 5040077001 |complex= 5040077000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 55
+|year= |author= 
+|description= Действующий музей («Подолье»)
+|image= Morozov house in Podolsk 2.jpg
+|wdid= Q128645188
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.437449 |long= 37.554987 |precise= yes
+|name= Жилой дом и торговая лавка с чайной купца Кананыкина
+|knid= 5031114000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 69/7
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения. Второй этаж сгорел в 2017 году, первый этаж полностью снесён осенью 2021 года.
+|image= Жилой дом и торговая лавка с чайной купца Кананыкина.jpg
+|wdid= 
+|wiki= 
+|commonscat= Lenin Avenue 69, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43704 |long= 37.55417 |precise= yes
+|name= Усадьба Савельевых
+|knid= 5031115000 |complex= 5031115000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 73
+|year= нач. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Усадьба Савельевых (жилой дом и торговая лавка купца; флигель; конюшня).jpg
+|wdid= Q128644851
+|wiki= 
+|commonscat= Savelyev Estate |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= |long= |precise= yes
+|name= Жилой дом и торговая лавка купца
+|knid= 5030110000 |complex= 5031115000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 73
+|year= нач. XIX в. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= |long= |precise= yes
+|name= Флигель
+|knid= 5030110001 |complex= 5031115000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 73
+|year= нач. XIX в. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= |long= |precise= yes
+|name= Конюшня
+|knid= 5030110002 |complex= 5031115000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 73
+|year= нач. XIX в. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.438476 |long= 37.555651 |precise= yes
+|name= Жилой дом купца Перевязкина
+|knid= 5031116000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 84
+|year= 1904 г. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой дом купца Перевязкина.jpg
+|wdid= Q128644856
+|wiki= 
+|commonscat= Lenin Avenue 84, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.438364 |long= 37.555526 |precise= yes
+|name= Жилой дом купца Перевязкина
+|knid= 5031117000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 86
+|year= нач. XX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения. В 2022 году деревянные наличники были уничтожены и заменены стеклопакетами.
+|image= Жилой дом купца Перевязкина (2).jpg
+|wdid= Q128644865
+|wiki= 
+|commonscat= Lenin Avenue 86, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434839 |long= 37.550792 |precise= yes
+|name= Жилой дом
+|knid= 5031118000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 89/18
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом (Подольск).jpg
+|wdid= Q128644871
+|wiki= 
+|commonscat= Lenin Avenue 89, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43463 |long= 37.55041 |precise= yes
+|name= Жилой дом и торговая лавка купца И.Т. Макарова (И.И. Бородачёва)
+|knid= 5000000060
+|knid-new= 501410763880005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 91/23
+|year= 1832 г. |author= 
+|description= Здание, где в 1917 г. находился Подольский Совет рабочих, солдатских и крестьянских депутатов
+|image= Здание, где находился подольский совет рабочих, солдатских и крестьянских депутатов 7152.JPG
+|wdid= Q128644501
+|wiki= 
+|commonscat= Lenin Avenue 91/23, Podolsk |protection= Р
+|link= 
+|document= d25011990
+}}
+{{monument |type= architecture |status= 
+|lat= 55.438047 |long= 37.554915 |precise= yes
+|name= Дом с лавкой Щёкиных
+|knid= 5031119000
+|knid-new= 501610644450004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 92
+|year= кон. ХIX – нач. ХХ в. |author= 
+|description= 
+|image= Жилой_дом с лавкой купцов Щёкиных 2020 01.jpg
+|wdid= Q128644880
+|wiki= 
+|commonscat= Lenin Avenue 92, Podolsk |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434395 |long= 37.550181 |precise= yes
+|name= Жилой дом и торговая лавка купца Руликова
+|knid= 5031120000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 93-93А
+|year= 1-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца Руликова.jpg
+|wdid= Q128644886
+|wiki= 
+|commonscat= Lenin Avenue 93, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43427 |long= 37.54997 |precise= yes
+|name= Жилой дом и торговая лавка купца Петрова
+|knid= 5031121000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 95
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Проспект Ленина, 95 (Подольск).jpg
+|wdid= Q128644895
+|wiki= 
+|commonscat= Lenin Avenue 95, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437914 |long= 37.554681 |precise= yes
+|name= Жилой дом купца П.И. Щёкина
+|knid= 5031122000
+|knid-new= 501610644470004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 96/10
+|year= 1875 г. |author= 
+|description= 
+|image= Жилой дом купца П.И. Щекина.jpg
+|wdid= Q128644905
+|wiki= 
+|commonscat= Lenin Avenue 96/10, Podolsk |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43414 |long= 37.54984 |precise= yes
+|name= Усадьба купца Петрова
+|knid= 5031106000 |complex= 5031106000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 97-97А
+|year= XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца Петрова (97).jpg
+|wdid= Q128644786
+|wiki= 
+|commonscat= Lenin Avenue 97, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= |long= |precise= no
+|name= Жилой дом и торговая лавка
+|knid= 5031106002 |complex= 5031106000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 97
+|year= 1-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца Петрова (97).jpg
+|wdid= 
+|wiki= 
+|commonscat= Lenin Avenue 97, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.433992 |long= 37.550064 |precise= yes
+|name= Флигель
+|knid= 5031106001 |complex= 5031106000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 97А
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Podolsk Petrov estate wing.jpg
+|wdid= Q128644791
+|wiki= 
+|commonscat= Lenin Avenue 97A, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437712 |long= 37.553809 |precise= yes
+|name= Усадьба А.В. Робинова
+|knid= 5031107000 |complex= 5031107000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 98/9
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Проспект Ленина, 98-9 (Подольск) 04.jpg
+|wdid= Q128644800
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437741 |long= 37.554225 |precise= yes
+|name= Жилой дом и торговая лавка купца
+|knid= 5031107001 |complex= 5031107000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 98/9
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Проспект_Ленина, 98-9 (Подольск) 03.jpg
+|wdid= Q128644804
+|wiki= 
+|commonscat= Lenin Avenue 98/9, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437606 |long= 37.554068 |precise= yes
+|name= Хозяйственная постройка (лабаз)
+|knid= 5031107002 |complex= 5031107000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 100
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Усадьба А. В. Робинова (хозяйственная постройка, лабаз).jpg
+|wdid= Q128644809
+|wiki= 
+|commonscat= Lenin Avenue 100, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type=architecture
+|lat=55.43402 |long=37.54960 |precise=yes
+|name=Жилой дом купца Петрова |knid=5031123000
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=проспект Ленина, 99
+|year=сер. XIX в.
+|description=
+|image=Жилой дом купца Петрова (99).jpg
+|wdid= Q128644914
+|wiki=
+|commonscat=
+|link= |protection=В |document=d04122002
+}}
+{{monument |type=architecture
+|lat=55.433838 |long=37.549561 |precise=yes
+|name=Жилой дом купца П.С. Аллилуева |knid=5031125000
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=проспект Ленина, 101
+|year=сер. XIX в.
+|description=
+|image=Жилой дом купца П.С. Аллилуева (101).jpg
+|wdid= Q128644921
+|wiki=
+|commonscat=
+|link= |protection=В |document=d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437506 |long= 37.553909 |precise= yes
+|name= Жилой дом Колесниковых
+|knid= 5031126000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 102
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой дом Колесниковых.jpg
+|wdid= Q128644925
+|wiki= 
+|commonscat= Lenin Avenue 102, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437465 |long= 37.553693 |precise= yes
+|name= Жилой дом Поляковых
+|knid= 5031127000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 104
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Проспект_Ленина, 104 (Подольск) 01.jpg
+|wdid= Q128644936
+|wiki= 
+|commonscat= Lenin Avenue 104, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437193 |long= 37.553429 |precise= yes
+|name= Жилой дом Д.Ф. Бочкова
+|knid= 5031128000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 106
+|year= 1-я пол. XIX в., XX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Подольск,_Ленина, 106.jpg
+|wdid= Q128644943
+|wiki= 
+|commonscat= Lenin Avenue 106, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.433195 |long= 37.549031 |precise= yes
+|name= Здание «Красные ряды»
+|knid= 5031129000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 107/49
+|year= нач. XIX в., много раз перестраивалось |author= арх. Н. Матвеев
+|description= Снесены в начале 2010-х годов. Выстроено новое здание в других пропорциях.
+|image= Shopping arcade Podolsk.jpg
+|wdid= 
+|wiki= 
+|commonscat= |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437148 |long= 37.553181 |precise= yes
+|name= Жилой дом и торговая лавка купца Щёкина-Кашеварова (Д.Ф. Бочкова)
+|knid= 5031130000
+|knid-new= 501610644580004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 108
+|year= сер. ХIХ - нач. XX вв. |author= 
+|description= 
+|image= Жилой_дом и торговая лавка купца Щекина-Кашеварова 2020 01.jpg
+|wdid= Q128644955
+|wiki= 
+|commonscat= Lenin Avenue 108, Podolsk |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432413 |long= 37.547778 |precise= yes
+|name= Здание Горкома КПСС
+|knid= 5040141000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 109/61
+|year= ранее 1832 г., 1930-е гг. |author= 
+|style= конструктивизм
+|description= Изначально гостиница купца Аллилуева, неоднократно перестраивалась, в 30-е годы окончательно перестроена в конструктивистском стиле.
+|image= Здание_Горкома КПСС в Подольске 2021.jpg
+|wdid= Q128645202
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437031 |long= 37.553028 |precise= yes
+|name= Жилой дом и торговая лавка купца Щёкина-Юркина (С.А. Сытова)
+|knid= 5031131000
+|knid-new= 501610644340004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 110
+|year= нач. XIX в. |author= 
+|description= 
+|image= Жилой_дом и торговая лавка купца Щекина-Юркина 2020 01.jpg
+|wdid= Q128644964
+|wiki= 
+|commonscat= Lenin Avenue 110, Podolsk |protection= М
+|link= 
+|document= d14112016
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43488 |long= 37.549678 |precise= yes
+|name= Жилой дом и торговая лавка купца Коровина (Голышев, пекарня Зыбина)
+|knid= 5031132000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 130 / улица Карла Маркса, 25
+|year= 1830-е гг. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца Коровина (Голышев, пекарня Зыбина).jpg
+|wdid= Q128644973
+|wiki= 
+|commonscat= Lenin Avenue 130, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434768 |long= 37.549534 |precise= yes
+|name= Жилой дом и торговая лавка купца Е.И. Волкова
+|knid= 5031133000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 132
+|year= 1-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца Е.И.Волкова.jpg
+|wdid= Q128644978
+|wiki= 
+|commonscat= Lenin Avenue 132, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434707 |long= 37.54939 |precise= yes
+|name= Жилой дом и торговая лавка купца Комарова
+|knid= 5031134000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 136
+|year= 1-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца Комарова.jpg
+|wdid= Q128644988
+|wiki= 
+|commonscat= Lenin Avenue 136, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434502 |long= 37.54877 |precise= yes
+|name= Жилой дом и торговая лавка купца П.Е. Толкушева
+|knid= 5031135000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 138
+|year= 1-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца П.Е. Толкушева.jpg
+|wdid= Q128644998
+|wiki= 
+|commonscat= Lenin Avenue 138, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43418 |long= 37.54880 |precise= yes
+|name= Жилой дом и торговая лавка купца И.Е. Чуркина
+|knid= 5031136000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 142
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Жилой дом и торговая лавка купца И.Е. Чуркина.jpg
+|wdid= Q128645007
+|wiki= 
+|commonscat= Lenin Avenue 142, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43403 |long= 37.54857 |precise= yes
+|name= Жилой дом и торговая лавка купцов братьев Простодушевых
+|knid= 5031137000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 144
+|year= 1-я пол. XIX в. |author= 
+|description= 
+|image= Podolsk, Lenin avenue, 144-144a.jpg
+|wdid= Q128645017
+|wiki= 
+|commonscat= Lenin Avenue 144, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434038 |long= 37.548267 |precise= yes
+|name= Жилой дом и торговая лавка купца Т.И. Сахарова
+|knid= 5031138000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 144а
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Podolsk, Lenin avenue, 144-144a.jpg
+|wdid= Q128645027
+|wiki= 
+|commonscat= Lenin Avenue 144A, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434038 |long= 37.548267 |precise= yes
+|name= Жилой дом и торговая лавка купца Кананыкина
+|knid= 5031139000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 146/66
+|year= 2-я пол. XIX в. |author= 
+|description= 
+|image= Дом Елизаровых.jpg
+|wdid= Q128645032
+|wiki= 
+|commonscat= Lenin Avenue 146, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.433026 |long= 37.547288 |precise= yes
+|name= Жилой дом
+|knid= 5040358000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 150/54
+|year=1940 г. |author= 
+|description= Сталинская архитектура.
+|image= 
+|wdid= Q128645835
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432669 |long= 37.546920 |precise= yes
+|name= Дом-коммуна подольского Рабочего жилищно-строительного кооперативного товарищества
+|knid= 5040199000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Ленина, 152
+|year= 1928 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Проспект Ленина, 152 (Подольск).jpg
+|wdid= Q128645428
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Литейная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.422689 |long= 37.542852 |precise= yes
+|name= Жилой дом
+|knid= 5040220000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 3
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Литейная, 3 (Подольск).jpg
+|wdid= Q128645522
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status=
+|lat= 55.422472 |long= 37.542289 |precise= yes
+|name= Жилой дом
+|knid= 5040249000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 4
+|year= 1956 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645634
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421807 |long= 37.542965 |precise= yes
+|name= Жилой дом
+|knid= 5040221000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 5/6
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Литейная 5-6 (Подольск).jpg
+|wdid= Q128645527
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421706 |long= 37.542374 |precise= yes
+|name= Жилой дом
+|knid= 5040226000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 6/8
+|year= 1956 г. |author= 
+|description= Сталинская архитектура.
+|image= Чистова, 8 (Подольск).jpg
+|wdid= Q128645549
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420851 |long= 37.543035 |precise= yes
+|name= Жилой дом
+|knid= 5040222000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 9
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Литейная, 9 (Подольск).jpg
+|wdid= Q128645531
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420244 |long= 37.543051 |precise= yes
+|name= Жилой дом
+|knid= 5040223000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 11
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Литейная, 11 (Подольск).jpg
+|wdid= Q128645536
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420230 |long= 37.544322 |precise= yes
+|name= Жилой дом
+|knid= 5040218000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 11А
+|year= 1930 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Литейная 11А (Подольск).jpg
+|wdid= Q128645513
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.416140 |long= 37.543505 |precise= yes
+|name= Жилой дом
+|knid= 5040244000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Литейная улица, 23/7
+|year= 1954 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645613
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Машиностроителей==
+{{monument |type= monument |status= 
+|lat= 55.412783 |long= 37.579067 |precise= yes
+|name= Памятник С. Орджоникидзе
+|knid= 5040342000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Машиностроителей
+|year=1937 г., 2019 г. |author= 
+|description=В 2019 году перенесён на новое место.
+|image= 
+|wdid= Q128645807
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Маштакова==
+{{monument |type= architecture |status= 
+|lat= 55.428628 |long= 37.525342 |precise= yes
+|name= Военный госпиталь
+|knid= 5040348000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Маштакова, 4
+|year= 1930-е гг., 1950-е гг. |author= 
+|description= Сталинский ампир.
+|image= Подольский военный госпиталь, главное здание.jpg
+|wdid= Q128645821
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Мира==
+{{monument |type= architecture |status= 
+|lat= 55.421686 |long= 37.569443 |precise= yes
+|name= Фабрика-кухня завода имени Орджоникидзе
+|knid= 5040172000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Мира, 4
+|year= нач. 1930-х гг. |author= 
+|style= конструктивизм
+|description= Сейчас дом культуры Завода имени Орджоникидзе (ЗиО)
+|image= Дом культуры ЗиО Подольск 2022.jpg
+|wdid= Q128645375
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.420817 |long= 37.571134 |precise= yes
+|name= Жилой дом
+|knid= 5040155000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Мира, 6
+|year= 1922 г. |author= арх. Л.А. Веснин
+|style= конструктивизм
+|description= Снесён в июне 2023 года
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= https://vk.com/wall-210899217_1947
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420618 |long= 37.572178 |precise= yes
+|name= Дом-коммуна завода Пароремонт
+|knid= 5040156000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Мира, 8
+|year= 1923 г. |author= арх. Л.А. Веснин
+|style= конструктивизм
+|description= 
+|image= Мира, 8 (Подольск) 02.jpg
+|wdid= Q128645281
+|wiki= 
+|commonscat= Mira Street 8, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420182 |long= 37.572806 |precise= yes
+|name= Дом-коммуна завода Пароремонт
+|knid= 5040157000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Мира, 10
+|year= 1923 г. |author= арх. Л.А. Веснин
+|style= конструктивизм
+|description= 
+|image= Мира, 10 (Подольск) 01.jpg
+|wdid= Q128645292
+|wiki= 
+|commonscat= Mira Street 10, Podolsk
+|link= 
+}}
+
+==Мраморная ул.==
+{{monument |type= history |status= destroyed
+|lat=  |long=  |precise= no
+|name= Дача купца Перевязкина, где жила семья Ульяновых
+|knid= 5030001000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Мраморная улица, 26/11
+|year= 1898 г. |author= 
+|description= Утрачена очень давно и снята с охраны, находилась где-то на территории ЦПКиО им. Талалихина
+|image= 
+|wdid= 
+|wiki= 
+|commonscat=  |protection= В
+|link= 
+|document= d31121998
+}}
+
+==Народная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.420009 |long= 37.538619 |precise= yes
+|name= Школа № 16
+|knid= 5040339000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Народная улица, 4
+|year= 1953 г. |author= 
+|description= Сталинская архитектура.
+|image= 
+|wdid= Q128645803
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Огородная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.433864 |long= 37.561634 |precise= yes
+|name= Жилой дом
+|knid= 5040207000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Огородная улица, 5/2
+|year= 1936 г. |author= 
+|description= Ранняя сталинская архитектура с элементами конструктивизма
+|image= Внутренний_двор раннесталинского дома в Подольске 2020.jpg
+|wdid= Q128645465
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Орджоникидзе==
+{{monument |type= architecture |status= 
+|lat= 55.421783 |long= 37.562389 |precise= yes
+|name= Жилой дом
+|knid= 5040171000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 1/10
+|year= нач. 1930-х гг. |author= 
+|style= конструктивизм
+|description= 
+|image= 
+|wdid= Q128645370
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421911 |long= 37.562898 |precise= yes
+|name= Жилой дом
+|knid= 5040165000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 3
+|year= кон. 1920-х гг. |author= 
+|style= конструктивизм
+|description= 
+|image= Орджоникидзе, 3 (Подольск).jpg
+|wdid= Q128645349
+|wiki= 
+|commonscat= Ordzhonikidze 3, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421185 |long= 37.562851 |precise= yes
+|name= Жилой дом
+|knid= 5040152000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 4
+|year= 1920 г. |author= 
+|description= 
+|image= Орджоникидзе, 4 (Подольск) 03.jpg
+|wdid= Q128645254
+|wiki= 
+|commonscat= Ordzhonikidze 4, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421633 |long= 37.564955 |precise= yes
+|name= Баня
+|knid= 5040159000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 7
+|year= 1932 г. |author= 
+|description= 
+|image= Орджоникидзе, 7 (Подольск) 01.jpg
+|wdid= Q128645307
+|wiki= 
+|commonscat= Ordzhonikidze 7, Podolsk
+|link= https://pastvu.com/p/1112800
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420283 |long= 37.570420 |precise= yes
+|name= Жилой дом
+|knid= 5040158000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 9
+|year= 1927 г. |author= арх. Б.Н. Шатнев
+|style= конструктивизм
+|description= 
+|image= Орджоникидзе, 9 (Подольск).jpg
+|wdid= Q128645302
+|wiki= 
+|commonscat= Ordzhonikidze 9, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420278 |long= 37.571306 |precise= yes
+|name= Общежитие паровозоремонтного завода
+|knid= 5040153000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 11
+|year= 1926 г. |author= арх. Л.А. Веснин
+|style= конструктивизм
+|description= Жилой дом.
+|image= Орджоникидзе, 11 (Подольск).jpg
+|wdid= Q128645263
+|wiki= 
+|commonscat= Ordzhonikidze 11, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.419752 |long= 37.572030 |precise= yes
+|name= Общежитие паровозоремонтного завода
+|knid= 5040154000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Орджоникидзе, 13
+|year= 1926 г. |author= арх. Л.А. Веснин
+|style= конструктивизм
+|description= Жилой дом
+|image= Орджоникидзе, 13 (Подольск).jpg
+|wdid= Q128645272
+|wiki= 
+|commonscat= Ordzhonikidze 13, Podolsk
+|link= 
+}}
+
+==ул. Павлика Морозова==
+{{monument |type= architecture |status= 
+|lat= 55.446820 |long= 37.545420 |precise= yes
+|name= Дворец пионеров
+|knid= 5040251000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Павлика Морозова, 69
+|year= 1955 г. |author= 
+|description= Сталинская архитектура.
+|image= 
+|wdid= Q128645637
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Парковая ул.==
+{{monument |type= architecture |status= 
+|lat= 55.43427 |long= 37.52119 |precise= yes
+|name= Усадьба «Ивановское»
+|knid= 5010353000 |complex= 5010353000
+|knid-new= 501420111450006
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= кон. XVIII в., кон. XVIII - нач. XIX вв., 1-я пол. XIX в., XIX в. |author= 
+|description= 
+|image= Ivanovskoye 2.jpg
+|wdid= Q16157284
+|wiki= Ивановское (усадьба)
+|commonscat= Ivanovskoye (Podolsk) |protection= Ф
+|link= http://kultura-podolsk.ru/index.php?option=com_attraction&amp;Itemid=10§ion=items§ion=items&amp;task=one&amp;id=4
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43474 |long= 37.52114 |precise= yes
+|name= Главный дом с флигелями
+|knid= 5010353001 |complex= 5010353000
+|knid-new= 501410111450016
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= кон. XVIII в., 1-я пол. XIX в. |author= 
+|description= 
+|image= Ivanovskoye 1.jpg
+|wdid= Q128644589
+|wiki= 
+|commonscat= Main house of the Ivanovskoye Estate in Podolsk |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43434 |long= 37.52181 |precise= yes
+|name= Восточный флигель
+|knid= 5000002968 |complex= 5010353000
+|knid-new= 501410111450046
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= |author= 
+|description= 
+|image= Восточный флигерь.jpg
+|wdid= Q128644527
+|wiki= 
+|commonscat= East wing of the Ivanovskoye Estate in Podolsk |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43441 |long= 37.52068 |precise= yes
+|name= Западный флигель
+|knid= 5000002969 |complex= 5010353000
+|knid-new= 501410111450036
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= |author= 
+|description= 
+|image= Западный флигерь.jpg
+|wdid= Q128644538
+|wiki= 
+|commonscat= West wing of the Ivanovskoye Estate in Podolsk |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43412 |long= 37.51980 |precise= yes
+|name= Павильон («чайный домик»)
+|knid= 5010353002 |complex= 5010353000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= кон. XVIII - нач. XIX вв. |author= 
+|description= 
+|image= Ivanovskoye 5.jpg
+|wdid= Q128644595
+|wiki= 
+|commonscat= Pavilion of the Ivanovskoye Estate in Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43513 |long= 37.52145 |precise= yes
+|name= Парк
+|knid= 5010353003 |complex= 5010353000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= кон. XVIII в. |author= 
+|description= 
+|image= Лесопарк в усадьбе Ивановское.jpg
+|wdid= Q128644605
+|wiki= 
+|commonscat= Park of the Ivanovskoye Estate in Podolsk |protection= В
+|link= 
+|document= d13082021
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43455 |long= 37.52263 |precise= yes
+|name= Двухэтажный театр
+|knid= 5010353004 |complex= 5010353000
+|knid-new= 501410111450056
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= кон. XVIII в. |author= 
+|description= В руинах
+|image= Ivanovskoe Theatre.jpg
+|wdid= Q128644614
+|wiki= 
+|commonscat= Two-storey Theater of the Ivanovskoye Estate in Podolsk |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.434936 |long= 37.525815 |precise= yes
+|name= Служебные корпуса (хозяйственные постройки)
+|knid= 5010353005 |complex= 5010353000
+|knid-new= 501410111450066
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= кон. XVIII - нач. XIX вв. |author= 
+|description= Утрачены в 1970-е гг. Сохранились остатки фундамента в парке.
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43476 |long= 37.52186 |precise= yes
+|name= Ограда между главным домом и театром
+|knid= 5010353006 |complex= 5010353000
+|knid-new= 501410111450026
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 1
+|year= XIX в. |author= 
+|description= 
+|image= Ivanovskoe Remains of the fence.jpg
+|wdid= Q128644623
+|wiki= 
+|commonscat= Fence of the Ivanovskoye Estate in Podolsk |protection= Ф
+|link= 
+|document= d30081960
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43285 |long= 37.52035 |precise= yes
+|name= Каретный сарай
+|knid= 5031152000 |complex= 5010353000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Парковая улица, 4
+|year= 1810-1820-е гг. |author= 
+|description= 
+|image= Ivanovskoe Coachhouse.jpg
+|wdid= Q128645128
+|wiki= 
+|commonscat= Coach house of the Ivanovskoye Estate in Podolsk |protection= В
+|link= 
+|document= d23112006
+}}
+
+==Плещеевская ул.==
+{{monument |type= architecture |status= 
+|lat= |long= |precise= yes
+|name= Комплекс зданий цементного завода А.А. Пороховщикова (Вогау и Ко)
+|knid= 5040254000 |complex= 5040254000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица
+|year= кон. XIX в. – нач. XX в. |author= 
+|description= 
+|image= Подольск, Цемзавод (1875 г.) и железнодорожный мост.jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457216 |long= 37.570387 |precise= yes
+|name= Водонапорная башня Цемзавода
+|knid= 5040254001 |complex= 5040254000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица
+|year= нач. XX в. |author= 
+|description= 
+|image= Водонапорная башня Цементного завода «Вогау и Ко».jpg
+|wdid= Q116780068
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.452656 |long= 37.569638 |precise= yes
+|name= Административное здание
+|knid= 5040254002 |complex= 5040254000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 9
+|year= кон. XIX в. - нач. XX в. |author= 
+|description= 
+|image= Заводуправление цементного завода Подольска 2020 03.jpg
+|wdid= Q128645646
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.450792 |long= 37.569647 |precise= yes
+|name= Служебное здание
+|knid= 5040254003 |complex= 5040254000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 2
+|year= кон. XIX в. - нач. XX в. |author= 
+|description= Снесено в июле 2023 года
+|image= Амбулатория цементного завода Подольска 2020 02.jpg
+|wdid= 
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.453366 |long= 37.563962 |precise= yes
+|name= Фабричный корпус
+|knid= 5040254004 |complex= 5040254000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Гаражный проезд, владение 26А
+|year= нач. XX в. |author= 
+|description= [[Обсуждение:Культурное наследие России/Московская область/Подольск#5040254004|Памятник промышленной архитектуры в кирпичном стиле]]
+|image= 
+|wdid= Q128645650
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457243 |long= 37.571672 |precise= yes
+|name= Здание Шамотного завода с трубой
+|knid= 5040255000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 15, строение 1
+|year= 1937 г. |author= 
+|description= 
+|image= Труба и крыша корпуса Шамотного завода в Плещеево 2020.jpg
+|wdid= Q128645654
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457475 |long= 37.575325 |precise= yes
+|name= Жилой дом
+|knid= 5040260000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 17
+|year= 1943 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Плещеевская, 17 2020.jpg
+|wdid= Q128645667
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457475 |long= 37.577858 |precise= yes
+|name= Жилой дом
+|knid= 5040257000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 23
+|year= 1927 г. |author= 
+|description= 
+|image= Плещеевская, 23 2020.jpg
+|wdid= Q128645659
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.457189 |long= 37.581352 |precise= yes
+|name= Жилой дом
+|knid= 5040262000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 31
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Плещеевская, 32 2020 01.jpg
+|wdid= Q128645677
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.456821 |long= 37.574435 |precise= yes
+|name= Дом культуры «Плещеево»
+|knid= 5040259000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 38
+|year= 1938 г. |author= 
+|style= конструктивизм
+|description= В 1943-44 гг. в здании располагалась Женская школа снайперов ГУВ НКО СССР.
+|image= ДК Плещеево в Подольске 2020 02.jpg
+|wdid= Q128645662
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.456949 |long= 37.577337 |precise= yes
+|name= Жилой дом
+|knid= 5040261000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 40
+|year= 1940 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Плещеевская, 40 2020.jpg
+|wdid= Q128645672
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.456827 |long= 37.581218 |precise= yes
+|name= Жилой дом
+|knid= 5040263000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 42/6
+|year= 1920 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Плещеевская, 42 2020 02.jpg
+|wdid= Q128645682
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.456541 |long= 37.581909 |precise= yes
+|name= Жилой дом
+|knid= 5040264000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 44
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Плещеевская, 44 2020.jpg
+|wdid= Q128645686
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.455918 |long= 37.582439 |precise= yes
+|name= Жилой дом
+|knid= 5040265000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 44А
+|year= 1932 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Плещеевская, 44А 2020.jpg
+|wdid= Q128645690
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.455928 |long= 37.583709 |precise= yes
+|name= Дом-коммуна
+|knid= 5040266000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 46
+|year= 1935 г. |author= 
+|style= конструктивизм
+|description= Снесено в 2024 году
+|image= Podolsk, Moscow Oblast, Russia - panoramio (55).jpg
+|wdid= Q124322850
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.456030 |long= 37.585547 |precise= yes
+|name= Жилой дом
+|knid= 5040267000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 48
+|year= 1931 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Podolsk, Moscow Oblast, Russia - panoramio (60).jpg
+|wdid= Q128645699
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45521 |long= 37.60100 |precise= yes
+|name= Усадьба Н.Ф. фон Мекк «Плещеево», в которой жил П.И. Чайковский
+|knid= 5000809000 |complex= 5000809000
+|knid-new= 501420763840005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 49, 51, 53, 55, 57
+|year= |author= 
+|description= 
+|image= Plescheevo g dom.jpg
+|wdid= Q4365054
+|wiki= Плещеево (усадьба)
+|commonscat= Pleshcheyevo Estate |protection= Р
+|link= 
+|document= d25011990
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45535 |long= 37.60157 |precise= yes
+|name= Главный дом
+|knid= 5000809001 |complex= 5000809000
+|knid-new= 501410763840035
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 57
+|year= 1820-е гг., надстроен в 1926 г. |author= арх. Е.Д. Тюрин
+|description= Искажён перестройками
+|image= Главный_дом усадьбы 1.jpg
+|wdid= Q128644555
+|wiki= 
+|commonscat= Main building of the Pleshcheyevo estate |protection= Р
+|link= 
+|document= d25011990
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45560 |long= 37.60112 |precise= yes
+|name= Флигель
+|knid= 5000809002 |complex= 5000809000
+|knid-new= 501410763840015
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 53
+|year= |author= 
+|description= 
+|image= Plescheevo estate Wing.jpg
+|wdid= Q128644564
+|wiki= 
+|commonscat= Wing of the Pleshcheyevo estate |protection= Р
+|link= 
+|document= d25011990
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45568 |long= 37.60046 |precise= yes
+|name= Хозяйственная постройка
+|knid= 5000809003 |complex= 5000809000
+|knid-new= 501410763840025
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 55
+|year= |author= 
+|description= Перестроена в церковь
+|image= Plescheevo estate Building.jpg
+|wdid= Q128644569
+|wiki= 
+|commonscat= Outbuilding of the Pleshcheyevo estate |protection= Р
+|link= 
+|temples= 2623
+|document= d25011990
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45519 |long= 37.60028 |precise= no
+|name= Конюшня
+|knid= 5031075002 |complex= 5000809000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 49
+|year= |author= 
+|description= Руины?
+|image= 
+|wdid= Q128644666
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45510 |long= 37.60032 |precise= yes
+|name= Две пары обелисков
+|knid= 5031075001 |complex= 5000809000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 51
+|year= |author= 
+|description= 
+|image= Plescheevo estate Entrance obelisks.jpg
+|wdid= Q128644656
+|wiki= 
+|commonscat= Two pairs of obelisks in the Pleshcheyevo estate
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45600 |long= 37.60092 |precise= no
+|name= Девичья
+|knid= 5031075003 |complex= 5000809000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 51
+|year= |author= 
+|description= Руины?
+|image= 
+|wdid= Q128644669
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.45392 |long= 37.60138 |precise= yes
+|name= Парк
+|knid= 5031075004 |complex= 5000809000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Плещеевская улица, 55
+|year= |author= 
+|description= 
+|image= Plescheevo estate Park.jpg
+|wdid= Q128644674
+|wiki= 
+|commonscat= Park of the Pleshcheyevo estate
+|link= 
+}}
+
+==ул. Подольских Курсантов==
+{{monument |type= architecture |status= 
+|lat= 55.417296 |long= 37.546543 |precise= yes
+|name= Жилой дом
+|knid= 5040242000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Подольских Курсантов, 2/38
+|year= 1952 г. |author= 
+|description= Сталинская архитектура.
+|image= Подольских Курсантов, 2-38 (жилой дом).jpg
+|wdid= Q128645603
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.416943 |long= 37.545267 |precise= yes
+|name= Жилой дом
+|knid= 5040243000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Подольских Курсантов, 4
+|year= 1953 г. |author= 
+|description= Сталинская архитектура.
+|image= 
+|wdid= Q128645608
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Рабочая ул.==
+{{monument |type= architecture |status= 
+|lat= 55.429175 |long= 37.552471 |precise= yes
+|name= Проходные стадиона «Торпедо»
+|knid= 5040335000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 1
+|year= сер. 1920-х гг. |author= 
+|description= Ныне коммерческое здание.
+|image= Проходные_стадиона «Торпедо» Подольск 2021.jpg
+|wdid= Q128645783
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.433103 |long= 37.556164 |precise= yes
+|name= Казармы Подольского пехотного училища
+|knid= 5040189000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 7
+|year= 1933 г. |author= 
+|style= конструктивизм
+|description= Бывший индустриальный техникум.
+|image= Подольское пехотное училище.jpg
+|wdid= Q128645383
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43490 |long= 37.55732 |precise= yes
+|name= Церковь Воскресения Словущего
+|knid= 5000000055
+|knid-new= 501410365530005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 15 / Красная улица, 24
+|year= 1728 г., 1853-1854 гг. |author= арх. М.Д. Быковский
+|description= Восстановлена в 1990-е гг.
+|image= Church of the Renewal of the Temple of the Resurrection (Podolsk) 10.jpg
+|wdid= Q128644471
+|wiki= Храм Воскресения Христова (Подольск)
+|commonscat= Church of the Renewal of the Temple of the Resurrection (Podolsk) |protection= Р
+|link= 
+|sobory= 05117
+|document= d15032002
+}}
+{{monument |type=architecture
+|lat=55.432076 |long=37.556379 |precise=yes
+|name=Жилой дом |knid=5040188000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Рабочая улица, 16/33
+|year=1928 г.
+|description= 
+|image=
+|wdid= Q128645379
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style= конструктивизм
+}}
+{{monument |type=architecture
+|lat=55.433276 |long=37.557968 |precise=yes
+|name=Жилой дом |knid=5040281000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Рабочая улица, 24/23
+|year=1939 г.
+|description= Сталинская архитектура.
+|image=
+|wdid= Q128645746
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435442 |long= 37.560808 |precise= yes
+|name= Жилой дом
+|knid= 5040201000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 32/24
+|year= 1938 г. |author= 
+|description= Сталинский ампир.
+|image= Жилой дом, Рабочая улица, 32-24.jpg
+|wdid= Q128645436
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.436091 |long= 37.562883 |precise= yes
+|name= Жилой дом ИТР
+|knid= 5040202000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 36
+|year= 1937 г. |author= 
+|description= Сталинский ампир.
+|image= Рабочая_улица,_36_(Подольск).jpg
+|wdid= Q128645441
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437041 |long= 37.564176 |precise= yes
+|name= Жилой дом
+|knid= 5040210000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 38
+|year= 1939 г. |author= 
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645478
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Революционный пр.==
+{{monument |type= architecture |status= 
+|lat= 55.432367 |long= 37.561904 |precise= yes
+|name= Жилой дом
+|knid= 5040203000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 2/14
+|year= 1950-е гг., 1963 г. |author= 
+|description= Поздняя сталинская архитектура.
+|image= 
+|wdid= Q128645445
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type=architecture
+|lat=55.431713 |long=37.561320 |precise=yes
+|name=Жилой дом |knid=5040190000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Революционный проспект, 13/9
+|year=1929 г.
+|description= 
+|image=
+|wdid= Q128645388
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style= конструктивизм
+}}
+{{monument |type= architecture |status= 
+|lat= 55.431494 |long= 37.559999 |precise= yes
+|name= Жилой дом
+|knid= 5040191000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 15
+|year= 1928 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Ревпроспект, 15 (Подольск).jpg
+|wdid= Q128645393
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type=architecture
+|lat=55.432061 |long=37.560556 |precise=yes
+|name=Жилой дом |knid=5040283000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Революционный проспект, 16
+|year=1939 г.
+|description=
+|image=
+|wdid= Q128645753
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style= конструктивизм
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432337 |long= 37.560341 |precise= yes
+|name= Жилой дом
+|knid= 5040192000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 16А
+|year= 1934 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой_дом по Ревпроспекту, 16А Подольск 2020.jpg
+|wdid= Q110400507
+|wiki= 
+|commonscat= Revolution Prospect 16a (Podolsk)
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.430947 |long= 37.558373 |precise= yes
+|name= Жилой дом
+|knid= 5040193000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 17/23
+|year= 1934 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Podolsk, Revprospekt-17!32.jpg
+|wdid= Q128645403
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.430952 |long= 37.556460 |precise= yes
+|name= Жилой дом
+|knid= 5040194000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 23
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Конструктивистский элемент дома по Ревпроспекту, 23 Подольск 2020.jpg
+|wdid= Q128645408
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.430891 |long= 37.555184 |precise= yes
+|name= Жилой дом
+|knid= 5040195000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 25/12
+|year= 1930 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой_дом по проспекту Революционному 25-12 2021.jpg
+|wdid= Q128645412
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.431003 |long= 37.553487 |precise= yes
+|name= Дом культуры имени Лепсе
+|knid= 5040196000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 27
+|year= 1929 г. |author= арх. И.А. Иванов-Шиц
+|style= конструктивизм
+|description= 
+|image= Lepse cultural centre Podolsk.jpg
+|wdid= Q124322829
+|wiki= 
+|commonscat= House of culture Lepse
+|link= 
+}}
+{{monument |type=architecture
+|lat=55.431688 |long=37.558113 |precise=yes
+|name=Жилой дом |knid=5040282000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Революционный проспект, 32/34
+|year=1954 г.
+|description= Сталинская архитектура.
+|image=
+|wdid= Q128645748
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.431570 |long= 37.557304 |precise= yes
+|name= Жилой дом
+|knid= 5040197000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 34/29
+|year= 1927 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Podolsk, Moscow Oblast, Russia - panoramio (125).jpg
+|wdid= Q128645418
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type=architecture
+|lat=55.431407 |long=37.555714 |precise=yes
+|name= Жилой дом |knid=5040198000 |knid-new=
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address= Революционный проспект, 36/14
+|year=1930 г.
+|description= 
+|image=
+|wdid= Q128645424
+|wiki=
+|commonscat=
+|link= |protection= |document=
+|style= конструктивизм
+}}
+{{monument |type= architecture |status= 
+|lat= 55.431611 |long= 37.552903 |precise= yes
+|name= Жилой дом А.И. Полякова
+|knid= 5031140000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 29/7
+|year= кон. XIX в. – нач. XX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой дом А.И. Полякова (2).jpg
+|wdid= Q128645042
+|wiki= 
+|commonscat= Revolutsionny Avenue 29, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432687 |long= 37.550619 |precise= yes
+|name= Здание Земской управы
+|knid= 5031141000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 45
+|year= нач. XX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Здание Земской Управы.jpg
+|wdid= Q128645051
+|wiki= 
+|commonscat= Revolutsionny Avenue 45, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43286 |long= 37.55007 |precise= yes
+|name= Жилой дом городского головы Ф. С. Добротворского с торговыми лавками
+|knid= 5031324000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 47 / Советская площадь, 1
+|year= 1870-е гг., нач. ХХ в. |author= 
+|description= 
+|image= Жилой дом городского головы Ф. С. Добротворского с торговыми лавками.jpg
+|wdid= Q128645142
+|wiki= 
+|commonscat= Revolutsionny Avenue 47, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43224 |long= 37.552471 |precise= yes
+|name= Магазин Общества потребителей завода «Компания Зингер»
+|knid= 5031142000
+|knid-new= 501811316000004
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 50/34
+|year= 1913 г. |author= арх. В.А. Степанов
+|description= 
+|image= Здание_универмага «Зингер» Подольск 2021 01.jpg
+|wdid= Q128645057
+|wiki= 
+|commonscat= Revolutsionny Avenue 50, Podolsk |protection= М
+|link= 
+|document= d25062018
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434891 |long= 37.544863 |precise= yes
+|name= Дом купца М.А. Солодкова
+|knid= 5031143000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 53/44
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения. Ранее дом А.Ф. Шамшиной.
+|image= Дом купца М.А. Солодкова.jpg
+|wdid= Q128645065
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.433108 |long= 37.550208 |precise= yes
+|name= Жилой дом и торговая лавка купца Ф.С. Аллилуева
+|knid= 5031144000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 58
+|year= 2-я пол. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой дом и торговая лавка купца Ф.С. Аллилуева.jpg
+|wdid= Q128645070
+|wiki= 
+|commonscat= Revolutsionny Avenue 58, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.433231 |long= 37.549974 |precise= yes
+|name= Жилой дом купца Кананыкина
+|knid= 5031145000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 60
+|year= 2-я пол. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой_дом купца Кананыкина Подольск 2021.jpg
+|wdid= Q128645080
+|wiki= 
+|commonscat= Revolutsionny Avenue 60, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43417 |long= 37.547728 |precise= yes
+|name= Жилой дом купца А.А. Усанова
+|knid= 5031146000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 70
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения. Обшит пластиком.
+|image= Жилой дом купца А.А. Усанова (1).jpg
+|wdid= Q128645089
+|wiki= 
+|commonscat= Revolutsionny Avenue 70, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.434329 |long= 37.54718 |precise= yes
+|name= Жилой дом купца А.А. Усанова
+|knid= 5031147000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 72
+|year= кон. XIX в. (перестр. в XX в.). |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Жилой дом купца А.А. Усанова (2).jpg
+|wdid= Q128645095
+|wiki= 
+|commonscat= Revolutsionny Avenue 72, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= |long= |precise= yes
+|name= Флигель дома купца Усанова
+|knid= 5030111000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 72
+|year= кон. XIX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435147 |long= 37.544943 |precise= yes
+|name= Типография Н.А. Тощакова
+|knid= 5040142000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 80/42
+|year= 1909 г. |author= 
+|description= Позднее надстроен 3-й этаж.
+|image= Типография_Н.А. Тощакова Подольск 2020.jpg
+|wdid= Q128645207
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435493 |long= 37.544234 |precise= yes
+|name= Жилой дом
+|knid= 5040275000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Революционный проспект, 82/13
+|year=1936 г. |author= 
+|description=
+|style= конструктивизм
+|image= 
+|wdid= Q128645721
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Свердлова==
+{{monument |type= architecture |status= 
+|lat= 55.416638 |long= 37.526644 |precise= yes
+|name= Пороховой погреб
+|knid= 5040149000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Свердлова, 54Б
+|year= 1920-е гг. |author= 
+|description= 
+|image= Пороховые погреба в Подольске 03.jpg
+|wdid= Q128645226
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Северная ул.==
+{{monument |type= architecture |status= 
+|lat= 55.419183 |long= 37.572324 |precise= yes
+|name= Жилой дом
+|knid= 5040163000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Северная улица, 1
+|year= нач. 1930-х гг. |author= арх. Л.А. Веснин
+|style= конструктивизм
+|description= 
+|image= Северная, 1 (Подольск).jpg
+|wdid= Q128645334
+|wiki= 
+|commonscat= Severnaya Street 1, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.418776 |long= 37.572935 |precise= yes
+|name= Жилой дом
+|knid= 5040164000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Северная улица, 2
+|year= 1931 г. |author= арх. Б.Н. Шатнев
+|style= конструктивизм
+|description= 
+|image= Северная, 2 (Подольск) 01.jpg
+|wdid= Q128645343
+|wiki= 
+|commonscat= Severnaya Street 2, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.419544 |long= 37.572944 |precise= yes
+|name= Детский сад № 7
+|knid= 5040338000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Северная улица, 3
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Детский сад № 7 (Подольск) 02.jpg
+|wdid= Q128645793
+|wiki= 
+|commonscat= Severnaya Street 3, Podolsk
+|link= 
+}}
+
+==Северный туп.==
+{{monument |type= architecture |status= 
+|lat= 55.422531 |long= 37.563053 |precise= yes
+|name= Жилой дом
+|knid= 5040161000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Северный тупик, 3
+|year= нач. 1930-х гг. |author= арх. Б.Н. Шатнев
+|style= конструктивизм
+|description= 
+|image= Северный тупик, 3 (Подольск) 02.jpg
+|wdid= Q128645320
+|wiki= 
+|commonscat= Severny Impasse 3, Podolsk
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.422388 |long= 37.564193 |precise= yes
+|name= Жилой дом
+|knid= 5040162000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Северный тупик, 5
+|year= нач. 1930-х гг. |author= арх. Б.Н. Шатнев
+|style= конструктивизм
+|description= 
+|image= Северный тупик, 5 (Подольск) 01.jpg
+|wdid= Q128645325
+|wiki= 
+|commonscat= Severny Impasse 5, Podolsk
+|link= 
+}}
+
+==Соборная пл.==
+{{monument |type= architecture |status= 
+|lat= 55.43380 |long= 37.54639 |precise= yes
+|name= Собор Троицы Живоначальной
+|knid= 5010354000
+|knid-new= 501410471640006
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Соборная площадь, 3
+|year= 1819-1832 гг. |author= арх. предположительно О.И. Бове
+|description= Не закрывался
+|image= Holy Trinity Church Podolsk 2.jpg
+|wdid= Q4463559
+|wiki= Троицкий собор (Подольск)
+|commonscat= Holy Trinity Church (Podolsk) |protection= Ф
+|link= 
+|sobory= 05118
+|document= d30081960
+}}
+{{monument |type= history |status= 
+|lat= 55.433810 |long= 37.545952 |precise= no
+|name= Иконостасы Троицкого собора
+|knid= 5030112000 |complex= 5030112000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= 
+|year= 1898 г. |author= 
+|description= 
+|image= 
+|wdid= Q128644646
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+|document2= d31082006
+}}
+{{monument |type=history
+|lat= |long= |precise=yes
+|name= Иконостас главного алтаря, освящённый в честь Пресвятой Троицы
+|knid=5030112001 |complex=5030112000
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=
+|year=
+|description=
+|image=
+|wdid= |wiki=
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+|document2= d31082006
+}}
+{{monument |type=history
+|lat= |long= |precise=yes
+|name= Иконостас алтаря, освящённый в честь Успения Пресвятой Богородицы
+|knid=5030112002 |complex=5030112000
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=
+|year=
+|description=
+|image=
+|wdid= |wiki=
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+|document2= d31082006
+}}
+{{monument |type=history
+|lat= |long= |precise=yes
+|name= Иконостас алтаря, освящённый в честь Первоверховных апостолов Петра и Павла
+|knid=5030112003 |complex=5030112000
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=
+|year=
+|description=
+|image=
+|wdid= |wiki=
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+|document2= d31082006
+}}
+{{monument |type= monument |status= 
+|lat= 55.43429 |long= 37.54524 |precise= yes
+|name= Памятник-обелиск гренадерам Милорадовича, павшим на Подольской земле в 1812 году
+|knid= 5040082000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Соборная площадь
+|year= 1912 г., в советское время переделан, восстановлен в 1995 г. |author= 
+|description= 
+|image= Памятник подольск 4.jpg
+|wdid= Q128645194
+|wiki= 
+|commonscat= Monument to Miloradovich's grenadiers (Podolsk)
+|link= 
+}}
+
+==Советская ул.==
+{{monument |type= architecture |status= 
+|lat= 55.431744 |long= 37.551519 |precise= yes
+|name= Контора «Общество потребителей завода Ко Зингер»
+|knid= 5031148000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Советская улица, 28
+|year= 1914 г. |author= 
+|description= 
+|image= Контора «Общество потребителей завода Ко Зингер».jpg
+|wdid= Q128645102
+|wiki= 
+|commonscat= Sovetskaya street 28, Podolsk |protection= В
+|link= 
+|document= d04122002
+}}
+
+==Февральская ул.==
+{{monument |type= architecture |status= 
+|lat= 55.429844 |long= 37.555409 |precise= yes
+|name= Школа № 6
+|knid= 5040208000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 30
+|year= 1938 г. |author= 
+|style= конструктивизм
+|description= Постконструктивизм, здание сильно пострадало в пожаре 2024 года, восстановлено и обшито вентфасадом
+|image= Шестая_школа на ул. Февральской 2020 01.jpg
+|wdid= Q128645468
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= destroyed
+|lat= 55.429700 |long= 37.554206 |precise= no
+|name= Здание общества трезвости (Фролова)
+|knid= 5030113000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 37/8
+|year= кон. XIX в. |author= 
+|description= Снесено в 2015 году.
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43216 |long= 37.54958 |precise= yes
+|name= Присутственные места
+|knid= 5000000056 |complex= 5000000056
+|knid-new= 501420763850005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 50-52-52А, Советская площадь, 5-7
+|year= нач. XIX в. |author= 
+|description= 
+|image= Присутственные места 7130.JPG
+|wdid= Q128644480
+|wiki= 
+|commonscat= Provincial government offices, Podolsk |protection= Р
+|link= 
+|document= d15032002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43225 |long= 37.54943 |precise= yes
+|name= Главный дом и служебный корпус
+|knid= 5000000059 |complex= 5000000056
+|knid-new= 501410763850015
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Советская площадь, 7
+|year= 1838-1840 гг. |author= арх. Д.И. Висконти
+|description= Подольский краеведческий музей
+|image= Museum of regional studies in Podolsk.jpg
+|wdid= Q128644497
+|wiki= 
+|commonscat= |protection= Р
+|link= 
+|document= d15032002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432254 |long= 37.549912 |precise= yes
+|name= Флигель
+|knid= 5000000058 |complex= 5000000056
+|knid-new= 501410763850025
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 50
+|year= XIX в. |author= 
+|description= 
+|image= Флигель при тюрьме Присутственных мест (Подольск).jpg
+|wdid= Q128644492
+|wiki= 
+|commonscat= |protection= Р
+|link= 
+|document= d15032002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43204 |long= 37.54987 |precise= yes
+|name= Служебное здание
+|knid= 5000000057 |complex= 5000000056
+|knid-new= 501410763850035
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 52
+|year= XIX в. |author= 
+|description= 
+|image= Служебное здание 7107.JPG
+|wdid= Q128644488
+|wiki= 
+|commonscat= |protection= Р
+|link= 
+|document= d15032002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.43231 |long= 37.54982 |precise= yes
+|name= Храм иконы Божией Матери «Всех скорбящих Радость» при тюрьме Присутственных мест
+|knid= 5031325000 |complex= 5000000056
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Советская площадь, 5
+|year= 1-я пол. XIX в., 1876-1891 гг. |author= арх. П.Г. Егоров
+|description= 
+|image= 
+|wdid= Q128645151
+|wiki= 
+|commonscat= |protection= В
+|link= https://vk.com/@istorya_podolska-skorbyaschenskaya-cerkov-v-turemnom-zamke
+|document= d04122002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.432127 |long= 37.548402 |precise= yes
+|name= Дом купца Теняева
+|knid= 5031151000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 59
+|year= нач. XX в. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Дом купца Теняева.jpg
+|wdid= Q128645125
+|wiki= 
+|commonscat= |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= history |status= 
+|lat= 55.43324 |long= 37.54575 |precise= yes
+|name= Здание городской думы
+|knid= 5000810000
+|knid-new= 501410763860005
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Февральская улица, 65
+|year= 1901 г. |author= арх. В.А. Степанов
+|description= Здание, где размещались в первые месяцы после февральской революции совет рабочих, солдатских и крестьянских депутатов и в годы Великой Отечественной войны эвакогоспиталь. Также в здании располагалась женская прогимназия. В постановлении адрес «Февральская, 5». На боковых и заднем фасаде здания сохранились клейма на кирпичах подольского купца Н.Ф. Баранова.
+|image= Институт Экономики Подольск.jpg
+|wdid= Q128644580
+|wiki= 
+|commonscat= Fevralskaya street 65, Podolsk |protection= Р
+|link= 
+|document= d25011990
+}}
+
+==ул. Фёдорова==
+{{monument |type= architecture |status= 
+|lat= 55.434778 |long= 37.554157 |precise= yes
+|name= Насосная станция
+|knid= 5040148000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Фёдорова, 8А
+|year= 1915-1917 гг. |author= 
+|description= В 1928 г. возведена пристройка. [[Обсуждение:Культурное_наследие_России/Московская_область/Подольск#5040148000|Дореволюционная промышленная архитектура]]
+|image= Насосная станция Водоканала (Подольск) 01.jpg
+|wdid= Q128645222
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435156 |long= 37.552139 |precise= yes
+|name= Здания купца П.Е. Толкушева: кинематограф, бани
+|knid= 5031150000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Фёдорова, 19-21
+|year= 1914 г., 1909 г. |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Здания_купца П.Е. Толкушева 04.jpg
+|wdid= Q128645115
+|wiki= 
+|commonscat= Fedorov Street 19-21, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.437672 |long= 37.548685 |precise= yes
+|name= Насосная станция
+|knid= 5040572000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Фёдорова, 32
+|year= 1914 г. |author= 
+|description= [[Обсуждение:Культурное_наследие_России/Московская_область/Подольск#5040572000|Дореволюционная промышленная архитектура]]
+|image= Насосная станция (Подольск, улица Фёдорова).jpg
+|wdid= Q128645875
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.436561 |long= 37.549238 |precise= yes
+|name= Жилой дом
+|knid= 5031149000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Фёдорова, 35
+|year= 1888-1890 |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Ул. Фёдорова, 35 Подольск.jpg
+|wdid= Q128645111
+|wiki= 
+|commonscat= Fedorov Street 35, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+
+==ул. Халатова==
+{{monument |type= architecture |status= 
+|lat= 55.441107 |long= 37.575876 |precise= yes
+|name= Жилой дом
+|knid= 5040366000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Халатова, 12А
+|year= 1925 г. |author= 
+|description= 
+|image= 
+|wdid= Q128645848
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==ул. Чистова==
+{{monument |type= architecture |status= 
+|lat= 55.421807 |long= 37.544241 |precise= yes
+|name= Жилой дом
+|knid= 5040214000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 4
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой_дом по улице Чистова Подольск лето 2020.jpg
+|wdid= Q128645496
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420947 |long= 37.544746 |precise= yes
+|name= Жилой дом
+|knid= 5040215000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 5
+|year= 1929 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Жилой дом улица Чистова 5 Подольск 2026 01.jpg
+|wdid= Q128645500
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.420834 |long= 37.544241 |precise= yes
+|name= Жилой дом
+|knid= 5040216000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 7
+|year= 1930 г. |author= 
+|style= конструктивизм
+|description= 
+|image= Чистова, 7 (Подольск) 02.jpg
+|wdid= Q128645504
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421581 |long= 37.541203 |precise= yes
+|name= Жилой дом
+|knid= 5040245000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 10
+|year= 1955 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645616
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421236 |long= 37.541144 |precise= yes
+|name= Жилой дом
+|knid= 5040246000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 15
+|year= 1954 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645621
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421184 |long= 37.540339 |precise= yes
+|name= Жилой дом
+|knid= 5040247000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 17
+|year= 1952 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645624
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= architecture |status= 
+|lat= 55.421187 |long= 37.539787 |precise= yes
+|name= Жилой дом
+|knid= 5040248000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= улица Чистова, 19/1
+|year= 1952 г. |author=
+|style= 
+|description=Сталинская архитектура.
+|image= 
+|wdid= Q128645629
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==пр. Юных Ленинцев==
+{{monument |type= architecture |status= 
+|lat= 55.473970 |long= 37.562586 |precise= yes
+|name= Жилой дом Окороковых
+|knid= 5040362000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= проспект Юных Ленинцев, 3
+|year= ранее 1920 г. |author= 
+|description= 
+|image= 
+|wdid= Q128645839
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Разное==
+{{monument |type= history |status= 
+|lat= 55.40817 |long= 37.47068 |precise= yes
+|name= Памятник Герою Советского Союза В.В. Талалихину на месте его гибели в бою 27 октября 1941 года
+|knid= 5010360000
+|knid-new= 501410763830006
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= мкрн. Кузнечики, на шоссе близ мостов через Мочу
+|year= 1969 |author= скульп. В.В. Глебов-Вадбольский
+|description= 
+|image= Памятник_Герою Советского Союза В. В. Талалихину Подольск.jpg
+|wdid= Q128644636
+|wiki= 
+|commonscat= Monument to V.V. Talalikhin in Podolsk |protection= Ф
+|link= 
+|document= d04121974
+}}
+{{monument |type=architecture
+|lat=55.437347 |long=37.559029 |precise=yes
+|name=Комплекс Горпарка |knid=5031102000 |complex=5031102000
+|region=ru-mos |district=Подольск
+|municipality=Подольск |munid=Q19520
+|address=Горпарк
+|year=1851 г.
+|description=Часть – памятник садово-паркового искусства местного (городского) значения
+|image=Avenue of limes Podolsk.jpg
+|wdid= Q128644683
+|wiki=
+|commonscat=
+|protection= М
+|link= |document=d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435657 |long= 37.558787 |precise= yes
+|name= Служебное здание
+|knid= 5031102001 |complex= 5031102000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Рабочая улица, 5Б
+|year= кон. XIX в. – нач. XX в. (перестр. в XX в.). |author= 
+|description= Памятник градостроительства и архитектуры городского значения.
+|image= Служебное_здание парка имени Талалихина, Подольск 2020.jpg
+|wdid= Q128644689
+|wiki= 
+|commonscat= Rabochaya Street 5B, Podolsk |protection= М
+|link= 
+|document= d06092002
+}}
+{{monument |type= architecture |status= 
+|lat= 55.435552 |long= 37.557954 |precise= yes
+|name= Трансформаторная подстанция
+|knid= 5040150000 |complex= 5031102000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= Горпарк
+|year= нач. XX в. |author= 
+|description= 
+|image= Старая трансформаторная будка 02.jpg
+|wdid= Q128645231
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= monument |status= 
+|lat= 55.435410 |long= 37.559141 |precise= yes
+|name= Бюст В.В. Талалихина
+|knid= 5040150001 |complex= 5031102000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= 
+|year= 1959 г. |author= скульп. З.И. Азгур, арх. Л.П. Земсков
+|description= В ЦПКиО им. В.В. Талалихина.
+|image= Бюст В.В. Талалихина в ЦПКиО (Подольск).JPG
+|wdid= Q128645236
+|wiki= 
+|commonscat= 
+|link= 
+}}
+
+==Памятники археологии==
+{{monument |type= archeology |status= 
+|lat= 55.454261 |long= 37.603359 |precise= no
+|name= Селище Плещеево
+|knid= 5000000730
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= 
+|year= XIV-XVIII в. |author= 
+|description= [https://komstroi-podolsk.ru/wp-content/uploads/2019/07/genplan-podolsk.jpg Генеральный план города]
+|image= 
+|wdid= Q128644510
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= archeology |status= 
+|lat= 55.434968 |long= 37.518575 |precise= no
+|name= Селище Ивановское
+|knid= 5031346000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= 
+|year= XIV-XVIII в. |author= 
+|description= [https://komstroi-podolsk.ru/wp-content/uploads/2019/07/genplan-podolsk.jpg Генеральный план города]
+|image= 
+|wdid= Q128645157
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= archeology |status= 
+|lat= 55.436084 |long= 37.549166 |precise= no
+|name= Село Подол
+|knid= 5031347000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= 
+|year= XVI-XIX в. |author= 
+|description= [https://komstroi-podolsk.ru/wp-content/uploads/2019/07/genplan-podolsk.jpg Генеральный план города]
+|image= 
+|wdid= Q128645161
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= archeology |status= 
+|lat= 55.440657 |long= 37.557193 |precise= no
+|name= Поселение многослойное Подол-1
+|knid= 5031349000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= историческая левобережная часть города
+|year= мезолит, неолит, II-I тыс. до н.э., XIII-XV в. |author= 
+|description= [https://komstroi-podolsk.ru/wp-content/uploads/2019/07/genplan-podolsk.jpg Генеральный план города]
+|image= 
+|wdid= Q128645171
+|wiki= 
+|commonscat= |protection= В
+|link= 
+|document= d21042004
+}}
+{{monument |type= archeology |status= 
+|lat= 55.437806 |long= 37.556689 |precise= no
+|name= Поселение «Подол-2»
+|knid= 5031348000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= музей-заповедник «Подолье», северо-восточная часть города, на территории музея-заповедника
+|year= XIII, XVII-XVIII в. |author= 
+|description= [https://komstroi-podolsk.ru/wp-content/uploads/2019/07/genplan-podolsk.jpg Генеральный план города]
+|image= 
+|wdid= Q128645167
+|wiki= 
+|commonscat=  |protection= В
+|link= 
+|document= d13072005
+}}
+{{monument |type= archeology |status= 
+|lat= |long= |precise= no
+|name= Селище «Подол-3»
+|knid= 5031077000
+|knid-new= 
+|region= ru-mos |district= Подольский район
+|municipality= Подольск |munid= Q19520
+|address= в историческом центре города, на правом берегу р. Москвы
+|year= XVI-XIX вв. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= В
+|link= 
+|document= d07102016
+}}
+{{monument |type= archeology |status= 
+|lat= |long= |precise= no
+|name= Селище «Подол-4»
+|knid= 5031078000
+|knid-new= 
+|region= ru-mos |district= Подольский район
+|municipality= Подольск |munid= Q19520
+|address= историческая часть города, в пойме левого берега р. Пахра, в 0,03 – 0,05 км к востоку от автодорожного моста через реку
+|year= XVII-XIX вв. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= В
+|link= 
+|document= d08042015
+}}
+{{monument |type= archeology |status= 
+|lat= 55.444110 |long= 37.587179 |precise= no
+|name= Местонахождение «Добрятино 2»
+|knid= 5031350000
+|knid-new= 
+|region= ru-mos |district= Подольск
+|municipality= Подольск |munid= Q19520
+|address= 
+|year= каменный век, I тыс. до н.э., XI в. |author= 
+|description= [https://komstroi-podolsk.ru/wp-content/uploads/2019/07/genplan-podolsk.jpg Генеральный план города] Предположительно, летописный город Добрятин.
+|image= 
+|wdid= Q128645175
+|wiki= 
+|commonscat= 
+|link= 
+}}
+{{monument |type= archeology |status= 
+|lat= |long= |precise= no
+|name= Поселение «Добрятино 1»
+|knid= 5000002822
+|knid-new= 
+|region= ru-mos |district= Подольский район
+|municipality= Подольск |munid= 
+|address= 0.5 км северо-восточнее бывш. села Добрятино
+|year= эпоха мезолита, XI-XVII вв. |author= 
+|description= 
+|image= 
+|wdid= 
+|wiki= 
+|commonscat= |protection= В
+|link= 
+|document= d23112006
+}}
+
+==Документы==
+{{monument-documents|region=ru-mos
+|d30081960
+|d04121974
+|d25011990
+|d31121998
+|d15032002
+|d06092002
+|d04122002
+|d21042004
+|d13072005
+|d31082006
+|d23112006
+|d08042015
+|d07102016
+|d14112016
+|d14042017
+|d25062018
+|d13082021
+|d11052022
+|d01112023
+}}
+{{footer|type=Наследие}}
