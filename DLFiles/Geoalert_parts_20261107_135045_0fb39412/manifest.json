@@ -1,0 +1,33 @@
+﻿{
+    "original_filename":  "Open_UM_Geoalert-Russia-Moscow-Moscow-Region.zip",
+    "original_bytes":  353771209,
+    "original_sha256":  "65A9195A99F2675DDF90349AD5A93C581474A65F969C3F90483734A66E131141",
+    "part_size_bytes":  83886080,
+    "parts":  [
+                  {
+                      "file":  "part-001.bin",
+                      "bytes":  83886080,
+                      "sha256":  "520037EF4CFA4F442166BA6C0128A2D6FD2725631086F5CA29125EFE958E15D1"
+                  },
+                  {
+                      "file":  "part-002.bin",
+                      "bytes":  83886080,
+                      "sha256":  "2862071634610992EBA56F1825896AE49886EFDAB947C1A437D90D89AC3B2360"
+                  },
+                  {
+                      "file":  "part-003.bin",
+                      "bytes":  83886080,
+                      "sha256":  "084CBEFF71F1E08C8C82873C6E4D9D338788C180870F9CB69A30DABA851C312D"
+                  },
+                  {
+                      "file":  "part-004.bin",
+                      "bytes":  83886080,
+                      "sha256":  "7D97CE493C544CA9056DB0F24B2309C99672244E2583AE2F3753FB1FE091FA6B"
+                  },
+                  {
+                      "file":  "part-005.bin",
+                      "bytes":  18226889,
+                      "sha256":  "016DF0492A407909DAE4255165B02415858BE6D4FE867F3D482AA5186538BE02"
+                  }
+              ]
+}
