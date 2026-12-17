@@ -1,0 +1,22 @@
+{
+    "format_version":  1,
+    "original_file":  "stock_97-08Y.xpo",
+    "original_bytes":  113682622,
+    "sha256":  "c094a6beb71739aff736facb311d9b6f3411dff051355d0501278eb585796959",
+    "part_bytes":  80000000,
+    "part_count":  2,
+    "parts":  [
+                  {
+                      "index":  1,
+                      "file":  "stock_97-08Y.xpo.part-00001.bin",
+                      "bytes":  80000000,
+                      "sha256":  "e9c4a0c3ccf25c8964134510163c1b6b6a8cf7c165bf53d38569c886b8c42c83"
+                  },
+                  {
+                      "index":  2,
+                      "file":  "stock_97-08Y.xpo.part-00002.bin",
+                      "bytes":  33682622,
+                      "sha256":  "0b81ed09bae4252d5fb91d53e58f736f554e56e7cbce26888e84f8542b1e819f"
+                  }
+              ]
+}
